@@ -4,7 +4,7 @@
 
 ### Hi there ✋
 
-Hi, I am an AI full-stack engineer with 3 years of software development experience and 1 year of AI Agent development experience. I specialize in turning AI capabilities into real-world, deployable applications. If you have technical questions regarding digital transformation or AI-driven efficiency improvements, feel free to discuss them with me. I'm also looking to connect with peers who are building AI products and have business use cases, to explore potential collaborations.
+I am an AI full-stack engineer with 3 years of software development experience and 1 year of AI Agent development experience. I specialize in turning AI capabilities into real-world, deployable applications. If you have technical questions regarding digital transformation or AI-driven efficiency improvements, feel free to discuss them with me. I'm also looking to connect with peers who are building AI products and have business use cases, to explore potential collaborations.
 
 <!-- 
 #### 🔨 Coding Activities 
