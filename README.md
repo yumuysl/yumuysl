@@ -1,5 +1,5 @@
 <p align="center">
- <h3 align="center">🧑🏻‍💻 Learning 🧑🏻‍💻</h3>
+ <h3 align="center">🧑🏻‍💻 About me 🧑🏻‍💻</h3>
 </p>
 
 ### Hi there ✋
